@@ -74,10 +74,13 @@ nav ul li {
   transition: color 0.25s ease;
   cursor: pointer;
   user-select: none;
+  text-decoration: none;
 }
 
 body[data-theme='dark'] .nav-link {
   color: var(--text-dark);
+  background: transparent;
+  border: none;
 }
 
 .nav-link.active,

@@ -157,7 +157,9 @@ const Home = () => {
 
       <ProjectsSection />
 
-      <Contact />
+      <div id="contact">
+        <Contact />
+      </div>
     </>
   );
 };
